@@ -24,13 +24,13 @@ describe("course map", () => {
     }
   });
 
-  it("releases Stages 1–3 (Weeks 1–80), with seven day refs each and unique ids", () => {
-    expect(mainWeeks().filter((w) => w.released).map((w) => w.n)).toEqual(Array.from({ length: 80 }, (_, i) => i + 1));
+  it("releases Stages 1–4 (Weeks 1–120), with seven day refs each and unique ids", () => {
+    expect(mainWeeks().filter((w) => w.released).map((w) => w.n)).toEqual(Array.from({ length: 120 }, (_, i) => i + 1));
     for (const w of [...mainWeeks(), ...course.tracks.flatMap((t) => t.weeks)]) {
       if (!w.released) expect(w.days).toEqual([]);
     }
     const refs = releasedDayRefs();
-    expect(refs).toHaveLength(560);
+    expect(refs).toHaveLength(840);
     expect(refs[0].ref.id).toBe("sentence-basics");
     expect(refs[6]).toMatchObject({ ref: { id: "w1-review", kind: "review" } });
     expect(refs[12]).toMatchObject({ ref: { id: "w2-conversation", kind: "conversation" } });
@@ -46,6 +46,9 @@ describe("course map", () => {
     expect(refs[468]).toMatchObject({ ref: { id: "w67-review", kind: "review" } });
     expect(refs[531]).toMatchObject({ ref: { id: "w76-review", kind: "review" } });
     expect(refs[559]).toMatchObject({ ref: { id: "w80-review", kind: "review" } });
+    expect(refs[560]).toMatchObject({ ref: { id: "old-friend-these-days", kind: "lesson" } });
+    expect(refs[622]).toMatchObject({ ref: { id: "w89-review", kind: "review" } });
+    expect(refs[839]).toMatchObject({ ref: { id: "w120-review", kind: "review" } });
     const ids = refs.map((r) => r.ref.id);
     expect(new Set(ids).size).toBe(ids.length);
     for (const id of ids) expect(id.length).toBeLessThanOrEqual(40);
@@ -101,7 +104,9 @@ describe("dayAfter", () => {
     expect(dayAfter("w58-review")).toMatchObject({ ref: { id: "the-shop-which-repairs-radios" }, number: 407 });
     expect(dayAfter("w67-review")).toMatchObject({ ref: { id: "stopped-smoking-healthy-habits" }, number: 470 });
     expect(dayAfter("w76-review")).toMatchObject({ ref: { id: "bored-or-boring-films" }, number: 533 });
-    expect(dayAfter("w80-review")).toBeNull();
+    expect(dayAfter("w80-review")).toMatchObject({ ref: { id: "old-friend-these-days" }, number: 561 });
+    expect(dayAfter("w89-review")).toMatchObject({ ref: { id: "make-do-the-shopping" }, number: 624 });
+    expect(dayAfter("w120-review")).toBeNull();
     expect(dayAfter("nope")).toBeNull();
   });
 });

@@ -854,48 +854,408 @@ const stage3Weeks: Week[] = [
   { ...week(80, ["Checkpoint: Stage 3 Review", "చెక్‌పాయింట్: ధైర్యంగా మాట్లాడటం పునశ్చరణ"]), released: true, days: week80Days },
 ];
 
-const stage4Weeks = weeks(81, [
-  ["Catching Up with an Old Friend", "పాత స్నేహితులతో కబుర్లు"],
-  ["The Train Had Left", "రైలు వెళ్లిపోయింది"],
-  ["Telling Longer Stories", "పెద్ద కథలు చెప్పడం"],
-  ["If I Had Known …", "ముందే తెలిసుంటే …"],
-  ["Just in Case", "ముందు జాగ్రత్తగా"],
-  ["What Did They Ask?", "వాళ్ళు ఏం అడిగారు?"],
-  ["Has It Been Sent?", "పంపించారా?"],
-  ["I Got It Repaired", "రిపేర్ చేయించాను"],
-  ["Everyday Idioms", "రోజువారీ idioms"],
-  ["Make or Do?", "Make ఆ, Do ఆ?"],
-  ["Phrasal Verbs with People", "మనుషులతో phrasal verbs"],
-  ["Health Insurance & Schemes", "హెల్త్ ఇన్సూరెన్స్, పథకాలు"],
-  ["Making Decisions Together", "కలిసి నిర్ణయం తీసుకోవడం"],
-  ["Checkpoint: Longer Talk", "చెక్‌పాయింట్: పెద్ద సంభాషణలు"],
-  ["News & Society", "వార్తలు, సమాజం"],
-  ["Village or City?", "పల్లెటూరా, సిటీనా?"],
-  ["Explaining Traditions", "మన సంప్రదాయాలు"],
-  ["Indian Food & Culture", "మన భోజనం, సంస్కృతి"],
-  ["Travel Experiences", "ప్రయాణ అనుభవాలు"],
-  ["Week 100: My English Journey", "100వ వారం: నా ఇంగ్లీష్ ప్రయాణం"],
-  ["Announcements & Longer Talks", "అనౌన్స్‌మెంట్లు, పెద్ద ప్రసంగాలు"],
-  ["Speaking for One Minute", "ఒక నిమిషం మాట్లాడటం"],
-  ["Formal or Informal?", "ఫార్మల్‌గానా, మామూలుగానా?"],
-  ["Saying No Nicely", "మర్యాదగా వద్దనడం"],
-  ["Bargaining & Negotiating", "బేరం, మాట్లాడి ఒప్పించడం"],
-  ["Solving Problems Together", "కలిసి సమస్య తీర్చడం"],
-  ["Checkpoint: Speaking Up", "చెక్‌పాయింట్: ధైర్యంగా చెప్పడం"],
-  ["Should Have, Could Have", "అలా చేసుంటే …"],
-  ["I'll Be Waiting", "నేను ఎదురుచూస్తుంటాను"],
-  ["Hope or Wish?", "Hope ఆ, Wish ఆ?"],
-  ["Both, Either, Neither", "రెండూ, ఏదో ఒకటి, ఏదీ కాదు"],
-  ["Describing Photos", "ఫోటోలు చూసి చెప్పడం"],
-  ["Clear Speech", "స్పష్టంగా మాట్లాడటం"],
-  ["Tone of Voice", "మాట తీరు"],
-  ["Technology & Change", "టెక్నాలజీ, మార్పులు"],
-  ["Sharing Experience", "అనుభవం పంచుకోవడం"],
-  ["Folk Tales & Proverbs", "జానపద కథలు, సామెతలు"],
-  ["Teaching Others", "ఇతరులకు నేర్పించడం"],
-  ["Stories from My Life", "నా జీవితంలో సంఘటనలు"],
-  ["Checkpoint: Stage 4 Review", "చెక్‌పాయింట్: సులభంగా ఇంగ్లీష్ పునశ్చరణ"],
-]);
+const week81Days: DayRef[] = [
+  { id: "old-friend-these-days", kind: "lesson", title: { en: "What Are You Doing These Days?", te: "ఈ మధ్య ఏం చేస్తున్నారు?" } },
+  { id: "old-friend-ive-moved", kind: "lesson", title: { en: "I've Moved to Guntur", te: "గుంటూరుకి మారిపోయాను" } },
+  { id: "old-friend-how-long", kind: "lesson", title: { en: "How Long Have You Been There?", te: "ఎన్నాళ్ళుగా అక్కడ ఉంటున్నారు?" } },
+  { id: "old-friend-i-know-him-well", kind: "lesson", title: { en: "I Know Him Well", te: "ఆయన నాకు బాగా తెలుసు" } },
+  { id: "old-friend-whats-new-with-you", kind: "lesson", title: { en: "So, What's New with You?", te: "మీ విశేషాలేంటి?" } },
+  { id: "w81-conversation", kind: "conversation", title: { en: "The School Reunion", te: "స్కూల్ రీయూనియన్" } },
+  { id: "w81-review", kind: "review", title: { en: "Old Friends, New News", te: "పాత స్నేహాలు, కొత్త విశేషాలు" } },
+];
+const week82Days: DayRef[] = [
+  { id: "train-had-already-left", kind: "lesson", title: { en: "The Train Had Already Left", te: "రైలు అప్పటికే వెళ్లిపోయింది" } },
+  { id: "train-had-forgotten-ticket", kind: "lesson", title: { en: "I Had Forgotten My Ticket", te: "టికెట్ ఇంట్లోనే మర్చిపోయాను" } },
+  { id: "train-before-after-by-the-time", kind: "lesson", title: { en: "Before, After, By the Time", te: "ముందు, తర్వాత, అప్పటికి" } },
+  { id: "train-had-you-booked", kind: "lesson", title: { en: "Had You Booked a Seat?", te: "సీటు ముందే బుక్ చేశారా?" } },
+  { id: "train-what-a-journey", kind: "lesson", title: { en: "What a Journey!", te: "అబ్బ, ఏం ప్రయాణం!" } },
+  { id: "w82-conversation", kind: "conversation", title: { en: "Stuck at the Station", te: "స్టేషన్‌లో ఇరుక్కుపోయాం" } },
+  { id: "w82-review", kind: "review", title: { en: "Already Gone!", te: "అప్పటికే వెళ్లిపోయింది!" } },
+];
+const week83Days: DayRef[] = [
+  { id: "story-it-all-started", kind: "lesson", title: { en: "It All Started When …", te: "అసలు ఏం జరిగిందంటే" } },
+  { id: "story-and-then-suddenly", kind: "lesson", title: { en: "And Then, Suddenly", te: "అంతలో, ఉన్నట్టుండి" } },
+  { id: "story-id-never-seen-anything", kind: "lesson", title: { en: "I'd Never Seen Anything Like It", te: "అలాంటిది ఎప్పుడూ చూడలేదు" } },
+  { id: "story-you-wont-believe", kind: "lesson", title: { en: "You Won't Believe What Happened", te: "ఏం జరిగిందో తెలుసా?" } },
+  { id: "story-from-my-town", kind: "lesson", title: { en: "A Story from My Town", te: "మా ఊరి కథ" } },
+  { id: "w83-conversation", kind: "conversation", title: { en: "Stories on the Night Bus", te: "రాత్రి బస్సులో కథలు" } },
+  { id: "w83-review", kind: "review", title: { en: "Tell Me a Story", te: "ఒక కథ చెప్పండి" } },
+];
+const week84Days: DayRef[] = [
+  { id: "if-known-i-would-have-come", kind: "lesson", title: { en: "If I Had Known", te: "ముందే తెలిసుంటే" } },
+  { id: "if-known-it-was-a-scam", kind: "lesson", title: { en: "If I Had Known It Was a Scam", te: "మోసం అని తెలిసుంటే" } },
+  { id: "if-known-the-missed-checkup", kind: "lesson", title: { en: "The Check-Up I Missed", te: "చేయించుకోని చెకప్" } },
+  { id: "if-known-three-kinds-of-if", kind: "lesson", title: { en: "If It Rains, If It Had Rained", te: "మూడు రకాల If" } },
+  { id: "if-known-lessons-learned", kind: "lesson", title: { en: "What I Learned", te: "నేర్చుకున్న పాఠం" } },
+  { id: "w84-conversation", kind: "conversation", title: { en: "Lessons from Mistakes", te: "తప్పుల నుండి పాఠాలు" } },
+  { id: "w84-review", kind: "review", title: { en: "Lessons Learned", te: "నేర్చుకున్న పాఠాలు" } },
+];
+const week85Days: DayRef[] = [
+  { id: "just-in-case-take-an-umbrella", kind: "lesson", title: { en: "Take It Just in Case", te: "ఎందుకైనా మంచిది, తీసుకెళ్ళండి" } },
+  { id: "just-in-case-unless", kind: "lesson", title: { en: "Unless …", te: "… అయితే తప్ప" } },
+  { id: "just-in-case-as-long-as", kind: "lesson", title: { en: "As Long As …", te: "… అయితే చాలు" } },
+  { id: "just-in-case-or-if", kind: "lesson", title: { en: "In Case or If?", te: "In case ఆ, If ఆ?" } },
+  { id: "just-in-case-emergency-kit", kind: "lesson", title: { en: "My Emergency Kit", te: "నా ఎమర్జెన్సీ కిట్" } },
+  { id: "w85-conversation", kind: "conversation", title: { en: "The Cyclone Is Coming", te: "తుఫాను వస్తోంది" } },
+  { id: "w85-review", kind: "review", title: { en: "Ready for Anything", te: "దేనికైనా సిద్ధం" } },
+];
+const week86Days: DayRef[] = [
+  { id: "they-asked-if-i-had-eaten", kind: "lesson", title: { en: "She Asked If I Had Eaten", te: "తిన్నారా అని అడిగారు" } },
+  { id: "they-asked-where-i-lived", kind: "lesson", title: { en: "He Asked Where I Lived", te: "ఎక్కడ ఉంటారని అడిగారు" } },
+  { id: "they-told-me-to-bring-photos", kind: "lesson", title: { en: "They Told Me to Bring Photos", te: "ఫోటోలు తీసుకురమ్మన్నారు" } },
+  { id: "they-asked-told-or-said", kind: "lesson", title: { en: "Asked, Told or Said?", te: "asked, told, said తేడా" } },
+  { id: "they-asked-at-the-interview", kind: "lesson", title: { en: "At the Interview", te: "ఇంటర్వ్యూలో ఏం అడిగారంటే" } },
+  { id: "w86-conversation", kind: "conversation", title: { en: "The Doctor's Questions", te: "డాక్టర్ అడిగిన ప్రశ్నలు" } },
+  { id: "w86-review", kind: "review", title: { en: "What They Asked", te: "వాళ్ళు ఏం అడిగారంటే" } },
+];
+const week87Days: DayRef[] = [
+  { id: "has-been-sent-the-parcel", kind: "lesson", title: { en: "It Has Been Sent", te: "పంపించేశారు" } },
+  { id: "has-been-sent-will-be-ready", kind: "lesson", title: { en: "It Will Be Ready on Friday", te: "శుక్రవారానికి రెడీ అవుతుంది" } },
+  { id: "has-been-sent-being-repaired", kind: "lesson", title: { en: "It's Being Repaired", te: "రిపేర్ జరుగుతోంది" } },
+  { id: "has-been-sent-was-or-has-been", kind: "lesson", title: { en: "Was Sent or Has Been Sent?", te: "ఎప్పుడు పంపారు, పంపారా?" } },
+  { id: "has-been-sent-following-up", kind: "lesson", title: { en: "Following Up Firmly", te: "గట్టిగా, మర్యాదగా ఫాలో అప్" } },
+  { id: "w87-conversation", kind: "conversation", title: { en: "Where Is My Certificate?", te: "నా సర్టిఫికెట్ ఎక్కడ?" } },
+  { id: "w87-review", kind: "review", title: { en: "Has It Been Done?", te: "పని అయిందా?" } },
+];
+const week88Days: DayRef[] = [
+  { id: "got-it-done-scooter-serviced", kind: "lesson", title: { en: "I Got My Scooter Serviced", te: "స్కూటర్ సర్వీస్ చేయించాను" } },
+  { id: "got-it-done-having-it-painted", kind: "lesson", title: { en: "I'm Having It Painted", te: "పెయింట్ వేయిస్తున్నాను" } },
+  { id: "got-it-done-myself-or-someone", kind: "lesson", title: { en: "Myself or Someone Else?", te: "నేనే చేశానా, చేయించానా?" } },
+  { id: "got-it-done-at-the-tailor", kind: "lesson", title: { en: "Getting It Altered", te: "ఆల్టర్ చేయించడం" } },
+  { id: "got-it-done-how-much", kind: "lesson", title: { en: "How Much to Get It Fixed?", te: "రిపేర్ చేయించడానికి ఎంత?" } },
+  { id: "w88-conversation", kind: "conversation", title: { en: "Getting Ready for Ugadi", te: "ఉగాదికి ఇల్లు సిద్ధం" } },
+  { id: "w88-review", kind: "review", title: { en: "Got It Done!", te: "పని చేయించాను!" } },
+];
+const week89Days: DayRef[] = [
+  { id: "idioms-a-piece-of-cake", kind: "lesson", title: { en: "A Piece of Cake", te: "చాలా ఈజీ" } },
+  { id: "idioms-under-the-weather", kind: "lesson", title: { en: "Under the Weather", te: "ఒంట్లో కొంచెం బాలేదు" } },
+  { id: "idioms-once-in-a-blue-moon", kind: "lesson", title: { en: "Once in a Blue Moon", te: "ఎప్పుడో ఒకసారి" } },
+  { id: "idioms-in-the-same-boat", kind: "lesson", title: { en: "In the Same Boat", te: "మనందరిదీ ఒకటే పరిస్థితి" } },
+  { id: "idioms-or-literal-meaning", kind: "lesson", title: { en: "Idiom or Not?", te: "మాట అర్థమా, భావమా?" } },
+  { id: "w89-conversation", kind: "conversation", title: { en: "Friends at the Library", te: "లైబ్రరీలో స్నేహితులు" } },
+  { id: "w89-review", kind: "review", title: { en: "Idioms in Real Life", te: "నిజ జీవితంలో idioms" } },
+];
+const week90Days: DayRef[] = [
+  { id: "make-do-the-shopping", kind: "lesson", title: { en: "Do the Shopping, Make a List", te: "do, make తేడా" } },
+  { id: "make-do-a-mistake-a-favour", kind: "lesson", title: { en: "Make a Mistake, Do a Favour", te: "తప్పు చేయడం, సహాయం చేయడం" } },
+  { id: "make-do-take-a-bus", kind: "lesson", title: { en: "Take a Bus, Take Your Time", te: "take తో మాటలు" } },
+  { id: "make-do-have-lunch-get-rest", kind: "lesson", title: { en: "Have Lunch, Get Some Rest", te: "have, get వాడకం" } },
+  { id: "make-do-a-busy-saturday", kind: "lesson", title: { en: "A Busy Saturday", te: "పనుల శనివారం" } },
+  { id: "w90-conversation", kind: "conversation", title: { en: "Errands Before a Trip", te: "ప్రయాణానికి ముందు పనులు" } },
+  { id: "w90-review", kind: "review", title: { en: "Make, Do, Take or Have?", te: "make, do, take, have: ఏది ఎక్కడ?" } },
+];
+const week91Days: DayRef[] = [
+  { id: "phrasal-people-get-along", kind: "lesson", title: { en: "We Get Along Well", te: "బాగా కలిసిపోతాం" } },
+  { id: "phrasal-people-look-after", kind: "lesson", title: { en: "Look After, Look Up To", te: "చూసుకోవడం, గౌరవించడం" } },
+  { id: "phrasal-people-put-it-off", kind: "lesson", title: { en: "Let's Not Put It Off", te: "వాయిదా వేయొద్దు" } },
+  { id: "phrasal-people-gave-up-sugar", kind: "lesson", title: { en: "I Gave Up Sugar", te: "షుగర్ మానేశాను" } },
+  { id: "phrasal-people-count-on-me", kind: "lesson", title: { en: "You Can Count on Me", te: "నా మీద ఆధారపడొచ్చు" } },
+  { id: "w91-conversation", kind: "conversation", title: { en: "Helping Satish Move House", te: "సతీష్ ఇల్లు మారుతున్నారు" } },
+  { id: "w91-review", kind: "review", title: { en: "Friends We Can Count On", te: "మనం నమ్ముకునే స్నేహితులు" } },
+];
+const week92Days: DayRef[] = [
+  { id: "insurance-am-i-covered", kind: "lesson", title: { en: "Am I Covered?", te: "నాకు వర్తిస్తుందా?" } },
+  { id: "insurance-only-if-admitted", kind: "lesson", title: { en: "Only If You Are Admitted", te: "అడ్మిట్ అయితేనే" } },
+  { id: "insurance-which-documents", kind: "lesson", title: { en: "Which Documents Do I Need?", te: "ఏ పేపర్లు కావాలి?" } },
+  { id: "insurance-cashless-or-claim", kind: "lesson", title: { en: "Cashless or Claim Later?", te: "క్యాష్‌లెస్ ఆ, తర్వాత క్లెయిమా?" } },
+  { id: "insurance-claim-was-rejected", kind: "lesson", title: { en: "My Claim Was Rejected", te: "క్లెయిమ్ రిజెక్ట్ అయింది" } },
+  { id: "w92-conversation", kind: "conversation", title: { en: "At the Hospital Insurance Desk", te: "ఆసుపత్రిలో ఇన్సూరెన్స్ డెస్క్" } },
+  { id: "w92-review", kind: "review", title: { en: "Covered or Not?", te: "కవర్ అవుతుందా, లేదా?" } },
+];
+const week93Days: DayRef[] = [
+  { id: "decide-together-should-we", kind: "lesson", title: { en: "Should We or Shouldn't We?", te: "చేద్దామా, వద్దా?" } },
+  { id: "decide-together-main-reason", kind: "lesson", title: { en: "The Main Reason Is …", te: "ముఖ్య కారణం ఏంటంటే" } },
+  { id: "decide-together-what-do-you-think", kind: "lesson", title: { en: "What Do You All Think?", te: "మీరందరూ ఏమంటారు?" } },
+  { id: "decide-together-fair-point-but", kind: "lesson", title: { en: "Fair Point, But …", te: "నిజమే, కానీ …" } },
+  { id: "decide-together-weve-decided", kind: "lesson", title: { en: "So, We've Decided", te: "మొత్తానికి ఇదీ నిర్ణయం" } },
+  { id: "w93-conversation", kind: "conversation", title: { en: "Planning the New Year Get-Together", te: "న్యూ ఇయర్ గెట్-టుగెదర్ ప్లాన్" } },
+  { id: "w93-review", kind: "review", title: { en: "Let's Decide Together", te: "కలిసి నిర్ణయిద్దాం" } },
+];
+const week94Days: DayRef[] = [
+  { id: "longer-talk-catching-up-again", kind: "lesson", title: { en: "Catching Up Again", te: "మళ్ళీ కలిసినప్పుడు" } },
+  { id: "longer-talk-ready-for-anything", kind: "lesson", title: { en: "Ready for Anything", te: "దేనికైనా సిద్ధం" } },
+  { id: "longer-talk-getting-it-done", kind: "lesson", title: { en: "Getting It Done", te: "పని చేయించడం" } },
+  { id: "fix-it-clinic-6", kind: "lesson", title: { en: "Fix-It Clinic", te: "తప్పులు సరిచేసుకుందాం" } },
+  { id: "longer-talk-things-went-wrong", kind: "lesson", title: { en: "A Time Things Went Wrong", te: "అనుకున్నది జరగనప్పుడు" } },
+  { id: "w94-conversation", kind: "conversation", title: { en: "A Long Afternoon Chat", te: "సాయంత్రం దాకా కబుర్లు" } },
+  { id: "w94-review", kind: "review", title: { en: "Checkpoint", te: "చెక్‌పాయింట్" } },
+];
+const week95Days: DayRef[] = [
+  { id: "news-society-did-you-read", kind: "lesson", title: { en: "Did You Read About …?", te: "… గురించి చదివారా?" } },
+  { id: "news-society-in-my-view", kind: "lesson", title: { en: "In My View", te: "నా ఉద్దేశంలో" } },
+  { id: "news-society-on-the-other-hand", kind: "lesson", title: { en: "But On the Other Hand", te: "కానీ మరోవైపు" } },
+  { id: "news-society-fact-or-rumour", kind: "lesson", title: { en: "Is That True?", te: "నిజమేనా?" } },
+  { id: "news-society-what-people-say", kind: "lesson", title: { en: "What People Are Saying", te: "జనం ఏమంటున్నారంటే" } },
+  { id: "w95-conversation", kind: "conversation", title: { en: "The Morning Paper at the Library", te: "లైబ్రరీలో పొద్దున పేపర్" } },
+  { id: "w95-review", kind: "review", title: { en: "News and Views", te: "వార్తలు, అభిప్రాయాలు" } },
+];
+const week96Days: DayRef[] = [
+  { id: "village-city-although", kind: "lesson", title: { en: "Although It's Quiet", te: "ప్రశాంతంగా ఉన్నా కూడా" } },
+  { id: "village-city-despite-the-traffic", kind: "lesson", title: { en: "Despite the Traffic", te: "ట్రాఫిక్ ఉన్నా సరే" } },
+  { id: "village-city-however-therefore", kind: "lesson", title: { en: "However, Therefore", te: "అయినా, అందుకే" } },
+  { id: "village-city-but-or-despite", kind: "lesson", title: { en: "But, Although or Despite?", te: "ఏది ఎక్కడ వాడాలి?" } },
+  { id: "village-city-where-would-i-live", kind: "lesson", title: { en: "Where Would I Live?", te: "ఎక్కడ ఉంటే బాగుంటుంది?" } },
+  { id: "w96-conversation", kind: "conversation", title: { en: "Moving or Staying?", te: "మారాలా, ఉండాలా?" } },
+  { id: "w96-review", kind: "review", title: { en: "Two Sides of a Choice", te: "ఎంపికలో రెండు వైపులు" } },
+];
+const week97Days: DayRef[] = [
+  { id: "traditions-is-celebrated", kind: "lesson", title: { en: "It Is Celebrated in January", te: "జనవరిలో జరుపుకుంటారు" } },
+  { id: "traditions-so-that", kind: "lesson", title: { en: "So That They Can Fast", te: "ఉపవాసం ఉండటానికి" } },
+  { id: "traditions-why-do-people", kind: "lesson", title: { en: "Why Do People Do That?", te: "అలా ఎందుకు చేస్తారు?" } },
+  { id: "traditions-is-it-still-done", kind: "lesson", title: { en: "Is It Still Done?", te: "ఇప్పుడు కూడా చేస్తున్నారా?" } },
+  { id: "traditions-our-festivals-explained", kind: "lesson", title: { en: "Our Festivals, Explained", te: "మన పండుగల గురించి" } },
+  { id: "w97-conversation", kind: "conversation", title: { en: "A Visitor at Festival Time", te: "పండుగ రోజు అతిథి" } },
+  { id: "w97-review", kind: "review", title: { en: "Customs and Reasons", te: "ఆచారాలు, కారణాలు" } },
+];
+const week98Days: DayRef[] = [
+  { id: "food-culture-sour-and-spicy", kind: "lesson", title: { en: "It's Sour and Spicy", te: "పుల్లగా, కారంగా" } },
+  { id: "food-culture-made-from", kind: "lesson", title: { en: "It's Made from Green Gram", te: "పెసలతో చేస్తారు" } },
+  { id: "food-culture-fried-then-dipped", kind: "lesson", title: { en: "First Fried, Then Dipped", te: "ముందు వేయించి, తర్వాత పాకంలో" } },
+  { id: "food-culture-kuchipudi-kalamkari", kind: "lesson", title: { en: "Kuchipudi and Kalamkari", te: "కూచిపూడి, కలంకారి" } },
+  { id: "food-culture-andhra-or-hyderabadi", kind: "lesson", title: { en: "Andhra Food or Hyderabadi?", te: "ఆంధ్రా భోజనమా, హైదరాబాదీనా?" } },
+  { id: "w98-conversation", kind: "conversation", title: { en: "A Food Walk in Old Hyderabad", te: "పాత హైదరాబాద్‌లో ఫుడ్ వాక్" } },
+  { id: "w98-review", kind: "review", title: { en: "From the Kitchen to the Stage", te: "వంటింటి నుంచి వేదిక దాకా" } },
+];
+const week99Days: DayRef[] = [
+  { id: "travel-best-trip-ive-ever-had", kind: "lesson", title: { en: "The Best Trip I've Ever Had", te: "ఇప్పటివరకు బెస్ట్ ట్రిప్" } },
+  { id: "travel-have-you-been-to-hampi", kind: "lesson", title: { en: "Have You Been to Hampi?", te: "హంపి వెళ్ళారా?" } },
+  { id: "travel-the-worst-part", kind: "lesson", title: { en: "The Worst Part", te: "అసలు ఇబ్బంది అక్కడే" } },
+  { id: "travel-been-or-went", kind: "lesson", title: { en: "I've Been or I Went?", te: "been ఆ, went ఆ?" } },
+  { id: "travel-worth-a-visit", kind: "lesson", title: { en: "It's Worth a Visit", te: "తప్పకుండా చూడాల్సిందే" } },
+  { id: "w99-conversation", kind: "conversation", title: { en: "Travellers at a Guest House", te: "గెస్ట్‌హౌస్‌లో ప్రయాణికులు" } },
+  { id: "w99-review", kind: "review", title: { en: "Trips to Remember", te: "గుర్తుండిపోయే ప్రయాణాలు" } },
+];
+const week100Days: DayRef[] = [
+  { id: "english-journey-when-i-started", kind: "lesson", title: { en: "When I Started", te: "మొదలుపెట్టినప్పుడు" } },
+  { id: "english-journey-what-ive-learned", kind: "lesson", title: { en: "What I've Learned", te: "ఇప్పటివరకు నేర్చుకున్నది" } },
+  { id: "english-journey-still-hard", kind: "lesson", title: { en: "What's Still Hard", te: "ఇంకా కష్టంగా ఉన్నవి" } },
+  { id: "english-journey-used-to-now", kind: "lesson", title: { en: "I Used to Feel Shy", te: "ముందు మొహమాటంగా ఉండేది" } },
+  { id: "english-journey-whats-next", kind: "lesson", title: { en: "What's Next?", te: "తర్వాత ఏంటి?" } },
+  { id: "w100-conversation", kind: "conversation", title: { en: "Celebrating 100 Weeks", te: "100 వారాల వేడుక" } },
+  { id: "w100-review", kind: "review", title: { en: "Then, Now and Next", te: "అప్పుడు, ఇప్పుడు, తర్వాత" } },
+];
+const week101Days: DayRef[] = [
+  { id: "announcements-platform-change", kind: "lesson", title: { en: "Platform Change", te: "ప్లాట్‌ఫాం మార్పు" } },
+  { id: "announcements-now-boarding", kind: "lesson", title: { en: "Now Boarding", te: "బోర్డింగ్ మొదలైంది" } },
+  { id: "announcements-a-health-talk", kind: "lesson", title: { en: "A Health Talk", te: "ఆరోగ్యం మీద ప్రసంగం" } },
+  { id: "announcements-the-key-facts", kind: "lesson", title: { en: "What Were the Key Facts?", te: "ముఖ్యమైన విషయాలేంటి?" } },
+  { id: "announcements-public-meeting", kind: "lesson", title: { en: "At a Public Meeting", te: "పబ్లిక్ మీటింగ్‌లో" } },
+  { id: "w101-conversation", kind: "conversation", title: { en: "A Day of Announcements", te: "అనౌన్స్‌మెంట్ల రోజు" } },
+  { id: "w101-review", kind: "review", title: { en: "Listen for the Key Facts", te: "ముఖ్యమైన విషయాలు వినండి" } },
+];
+const week102Days: DayRef[] = [
+  { id: "one-minute-good-evening", kind: "lesson", title: { en: "Good Evening, Everyone", te: "అందరికీ నమస్కారం" } },
+  { id: "one-minute-first-also-finally", kind: "lesson", title: { en: "First, Also, Finally", te: "మొదట, అలాగే, చివరగా" } },
+  { id: "one-minute-for-example", kind: "lesson", title: { en: "For Example", te: "ఉదాహరణకి" } },
+  { id: "one-minute-talk-not-chat", kind: "lesson", title: { en: "A Talk, Not a Chat", te: "కబుర్లు కాదు, ప్రసంగం" } },
+  { id: "one-minute-to-sum-up", kind: "lesson", title: { en: "To Sum Up", te: "మొత్తం మీద" } },
+  { id: "w102-conversation", kind: "conversation", title: { en: "The Residents' Meeting", te: "రెసిడెంట్స్ మీటింగ్" } },
+  { id: "w102-review", kind: "review", title: { en: "One Minute, Three Points", te: "ఒక నిమిషం, మూడు పాయింట్లు" } },
+];
+const week103Days: DayRef[] = [
+  { id: "formal-informal-hi-or-dear-sir", kind: "lesson", title: { en: "Hi or Dear Sir?", te: "హాయ్ ఆ, డియర్ సర్ ఆ?" } },
+  { id: "formal-informal-could-you-possibly", kind: "lesson", title: { en: "Could You Possibly …?", te: "ఎంత మర్యాదగా అడగాలి?" } },
+  { id: "formal-informal-calling-regarding", kind: "lesson", title: { en: "I'm Calling Regarding …", te: "ఆఫీసుకి ఫార్మల్ కాల్" } },
+  { id: "formal-informal-two-ways", kind: "lesson", title: { en: "Saying It Two Ways", te: "ఒకే మాట, రెండు తీర్లు" } },
+  { id: "formal-informal-right-tone", kind: "lesson", title: { en: "The Right Tone for the Person", te: "మనిషిని బట్టి మాట" } },
+  { id: "w103-conversation", kind: "conversation", title: { en: "Messages for Every Occasion", te: "సందర్భానికి తగ్గ మెసేజ్‌లు" } },
+  { id: "w103-review", kind: "review", title: { en: "The Right Tone, Every Time", te: "ప్రతిసారీ సరైన మాట తీరు" } },
+];
+const week104Days: DayRef[] = [
+  { id: "saying-no-id-love-to-but", kind: "lesson", title: { en: "I'd Love To, But …", te: "రావాలనే ఉంది, కానీ …" } },
+  { id: "saying-no-im-afraid-i-cant", kind: "lesson", title: { en: "I'm Afraid I Can't", te: "కుదరదండీ" } },
+  { id: "saying-no-not-interested", kind: "lesson", title: { en: "No, Thank You, Not Interested", te: "అవసరం లేదండీ, థ్యాంక్స్" } },
+  { id: "saying-no-soft-or-firm", kind: "lesson", title: { en: "Soft No or Firm No?", te: "మెత్తగానా, గట్టిగానా?" } },
+  { id: "saying-no-but-i-can", kind: "lesson", title: { en: "Not That, But This", te: "అది కుదరదు, ఇది చేస్తాను" } },
+  { id: "w104-conversation", kind: "conversation", title: { en: "Too Many Requests", te: "ఒకేసారి చాలా రిక్వెస్ట్‌లు" } },
+  { id: "w104-review", kind: "review", title: { en: "A Kind No", te: "మర్యాదైన 'వద్దు'" } },
+];
+const week105Days: DayRef[] = [
+  { id: "bargain-whats-your-best-price", kind: "lesson", title: { en: "What's Your Best Price?", te: "చివరి ధర ఎంత?" } },
+  { id: "bargain-if-you-include-it", kind: "lesson", title: { en: "If You Include It, I'll Take It", te: "ఇది కలిపితే తీసుకుంటాను" } },
+  { id: "bargain-about-the-rent", kind: "lesson", title: { en: "About the Rent", te: "అద్దె గురించి" } },
+  { id: "bargain-meet-in-the-middle", kind: "lesson", title: { en: "Let's Meet in the Middle", te: "మధ్యలో కుదుర్చుకుందాం" } },
+  { id: "bargain-a-fair-quote", kind: "lesson", title: { en: "Getting a Fair Quote", te: "న్యాయమైన ధర" } },
+  { id: "w105-conversation", kind: "conversation", title: { en: "Buying a Second-Hand Scooter", te: "సెకండ్ హ్యాండ్ స్కూటర్ కొనడం" } },
+  { id: "w105-review", kind: "review", title: { en: "A Fair Deal", te: "న్యాయమైన బేరం" } },
+];
+const week106Days: DayRef[] = [
+  { id: "solve-together-whats-the-problem", kind: "lesson", title: { en: "What Exactly Is the Problem?", te: "అసలు సమస్య ఏంటి?" } },
+  { id: "solve-together-what-if-we", kind: "lesson", title: { en: "What If We …?", te: "… చేస్తే ఎలా ఉంటుంది?" } },
+  { id: "solve-together-might-not-work", kind: "lesson", title: { en: "That Might Not Work", te: "అది పని చేయకపోవచ్చు" } },
+  { id: "solve-together-who-does-what", kind: "lesson", title: { en: "Who Will Do What?", te: "ఎవరు ఏం చేస్తారు?" } },
+  { id: "solve-together-did-it-work", kind: "lesson", title: { en: "Did It Work?", te: "పరిష్కారం పని చేసిందా?" } },
+  { id: "w106-conversation", kind: "conversation", title: { en: "The Flooded Lane", te: "నీళ్ళు నిలిచిన సందు" } },
+  { id: "w106-review", kind: "review", title: { en: "Let's Solve It Together", te: "కలిసి పరిష్కరిద్దాం" } },
+];
+const week107Days: DayRef[] = [
+  { id: "speaking-up-news-and-customs", kind: "lesson", title: { en: "News and Customs", te: "వార్తలు, ఆచారాలు" } },
+  { id: "speaking-up-listen-and-pass-on", kind: "lesson", title: { en: "Listen and Pass It On", te: "విని, ఇంకొకరికి చెప్పడం" } },
+  { id: "speaking-up-tone-no-and-price", kind: "lesson", title: { en: "Tone, Refusals and Prices", te: "మాట తీరు, వద్దనడం, బేరం" } },
+  { id: "fix-it-clinic-7", kind: "lesson", title: { en: "Fix-It Clinic", te: "తప్పులు సరిచేసుకుందాం" } },
+  { id: "speaking-up-at-the-meeting", kind: "lesson", title: { en: "Speaking at the Meeting", te: "మీటింగ్‌లో మాట్లాడటం" } },
+  { id: "w107-conversation", kind: "conversation", title: { en: "The Annual General Meeting", te: "వార్షిక సమావేశం" } },
+  { id: "w107-review", kind: "review", title: { en: "Checkpoint", te: "చెక్‌పాయింట్" } },
+];
+const week108Days: DayRef[] = [
+  { id: "should-have-checked-the-bill", kind: "lesson", title: { en: "I Should Have Checked", te: "చెక్ చేసుండాల్సింది" } },
+  { id: "should-have-you-shouldnt-have", kind: "lesson", title: { en: "You Shouldn't Have!", te: "ఇంత అవసరం లేదు కదా!" } },
+  { id: "should-have-might-have-missed", kind: "lesson", title: { en: "He Might Have Missed the Bus", te: "బస్సు మిస్ అయ్యుండొచ్చు" } },
+  { id: "should-have-could-have-asked", kind: "lesson", title: { en: "You Could Have Asked Me", te: "నన్ను అడిగుండొచ్చు కదా" } },
+  { id: "should-have-next-time", kind: "lesson", title: { en: "Next Time, I'll …", te: "ఈసారి ఇలా చేస్తాను" } },
+  { id: "w108-conversation", kind: "conversation", title: { en: "The Late Caterer", te: "ఆలస్యంగా వచ్చిన క్యాటరర్" } },
+  { id: "w108-review", kind: "review", title: { en: "Looking Back", te: "వెనక్కి తిరిగి చూస్తే" } },
+];
+const week109Days: DayRef[] = [
+  { id: "ill-be-waiting-at-the-gate", kind: "lesson", title: { en: "I'll Be Waiting at the Gate", te: "గేట్ దగ్గర ఎదురుచూస్తుంటాను" } },
+  { id: "ill-be-waiting-this-time-tomorrow", kind: "lesson", title: { en: "This Time Tomorrow", te: "రేపు ఈ టైమ్‌కి" } },
+  { id: "ill-be-waiting-will-you-be", kind: "lesson", title: { en: "Will You Be Serving Breakfast?", te: "బ్రేక్‌ఫాస్ట్ ఉంటుందా?" } },
+  { id: "ill-be-waiting-or-ill-wait", kind: "lesson", title: { en: "I'll Wait or I'll Be Waiting?", te: "ఎదురుచూస్తాను, ఎదురుచూస్తుంటాను" } },
+  { id: "ill-be-waiting-travel-day-plan", kind: "lesson", title: { en: "A Travel Day Plan", te: "ప్రయాణ రోజు ప్లాన్" } },
+  { id: "w109-conversation", kind: "conversation", title: { en: "Meeting at the Station", te: "స్టేషన్‌లో కలవడం" } },
+  { id: "w109-review", kind: "review", title: { en: "Where Will You Be?", te: "మీరు ఎక్కడ ఉంటారు?" } },
+];
+const week110Days: DayRef[] = [
+  { id: "hope-wish-feel-better-soon", kind: "lesson", title: { en: "I Hope You Feel Better", te: "త్వరగా కోలుకోవాలి" } },
+  { id: "hope-wish-i-wish-i-could", kind: "lesson", title: { en: "I Wish I Could Come", te: "రాగలిగితే బాగుండు" } },
+  { id: "hope-wish-all-the-best", kind: "lesson", title: { en: "Wishing You All the Best", te: "అంతా మంచి జరగాలి" } },
+  { id: "hope-wish-which-one", kind: "lesson", title: { en: "Hope or Wish?", te: "ఏది ఎప్పుడు?" } },
+  { id: "hope-wish-hopes-for-others", kind: "lesson", title: { en: "May You Do Well", te: "బాగుండాలని ఆశీస్సులు" } },
+  { id: "w110-conversation", kind: "conversation", title: { en: "A Farewell for a Neighbour", te: "పొరుగువారికి వీడ్కోలు" } },
+  { id: "w110-review", kind: "review", title: { en: "Hopes and Blessings", te: "ఆశలు, ఆశీస్సులు" } },
+];
+const week111Days: DayRef[] = [
+  { id: "both-either-both-are-good", kind: "lesson", title: { en: "Both Are Good", te: "రెండూ బాగున్నాయి" } },
+  { id: "both-either-either-day-is-fine", kind: "lesson", title: { en: "Either Day Is Fine", te: "ఏ రోజైనా పర్వాలేదు" } },
+  { id: "both-either-neither-of-them", kind: "lesson", title: { en: "Neither of Them", te: "రెండిట్లో ఏదీ కాదు" } },
+  { id: "both-either-a-few-or-few", kind: "lesson", title: { en: "A Few or Few?", te: "కొన్ని ఉన్నాయా, దాదాపు లేవా?" } },
+  { id: "both-either-final-choice", kind: "lesson", title: { en: "Making the Final Choice", te: "చివరి నిర్ణయం" } },
+  { id: "w111-conversation", kind: "conversation", title: { en: "Choosing a Gift", te: "బహుమతి ఎంచుకోవడం" } },
+  { id: "w111-review", kind: "review", title: { en: "Which One Will It Be?", te: "ఏది తీసుకుందాం?" } },
+];
+const week112Days: DayRef[] = [
+  { id: "photos-in-this-photo", kind: "lesson", title: { en: "In This Photo", te: "ఈ ఫోటోలో" } },
+  { id: "photos-everyone-is-dancing", kind: "lesson", title: { en: "Everyone Is Dancing", te: "అందరూ ఆడుతున్నారు" } },
+  { id: "photos-it-must-be-morning", kind: "lesson", title: { en: "It Must Be Early Morning", te: "పొద్దున్నే అయ్యుంటుంది" } },
+  { id: "photos-taken-in-1985", kind: "lesson", title: { en: "This Was Taken in 1985", te: "ఇది 1985లో తీసింది" } },
+  { id: "photos-my-favourite-photo", kind: "lesson", title: { en: "My Favourite Photo", te: "నాకు బాగా నచ్చిన ఫోటో" } },
+  { id: "w112-conversation", kind: "conversation", title: { en: "Photos from the Function", te: "ఫంక్షన్ ఫోటోలు" } },
+  { id: "w112-review", kind: "review", title: { en: "What's in the Photo?", te: "ఫోటోలో ఏముంది?" } },
+];
+const week113Days: DayRef[] = [
+  { id: "clear-speech-very-well", kind: "lesson", title: { en: "Very Well, Not Wery Vell", te: "v, w తేడా" } },
+  { id: "clear-speech-zero-and-size", kind: "lesson", title: { en: "Zero, Size, Prize", te: "z సౌండ్" } },
+  { id: "clear-speech-no-extra-vowel", kind: "lesson", title: { en: "School, Not Iskool", te: "ముందు అచ్చు చేర్చకుండా" } },
+  { id: "clear-speech-word-stress", kind: "lesson", title: { en: "PHOtograph, phoTOgraphy", te: "ఒత్తి పలికే చోటు" } },
+  { id: "clear-speech-slow-and-clear", kind: "lesson", title: { en: "Slow and Clear", te: "మెల్లగా, స్పష్టంగా" } },
+  { id: "w113-conversation", kind: "conversation", title: { en: "A Call from Far Away", te: "దూరం నుండి ఫోన్" } },
+  { id: "w113-review", kind: "review", title: { en: "Loud and Clear", te: "స్పష్టంగా వినిపిస్తోంది" } },
+];
+const week114Days: DayRef[] = [
+  { id: "tone-of-voice-up-or-down", kind: "lesson", title: { en: "Up or Down?", te: "గొంతు పైకా, కిందికా?" } },
+  { id: "tone-of-voice-sounding-polite", kind: "lesson", title: { en: "Sounding Polite", te: "మర్యాదగా వినిపించడం" } },
+  { id: "tone-of-voice-stress-for-meaning", kind: "lesson", title: { en: "I Said Tuesday", te: "ముఖ్యమైన పదం మీద ఒత్తి" } },
+  { id: "tone-of-voice-same-words", kind: "lesson", title: { en: "Same Words, Different Tone", te: "అవే మాటలు, వేరే తీరు" } },
+  { id: "tone-of-voice-feelings", kind: "lesson", title: { en: "Happy, Sorry, Surprised", te: "గొంతులో భావం" } },
+  { id: "w114-conversation", kind: "conversation", title: { en: "A Difficult Customer Call", te: "కష్టమైన కస్టమర్ కాల్" } },
+  { id: "w114-review", kind: "review", title: { en: "Say It Kindly", te: "మర్యాదగా చెప్పండి" } },
+];
+const week115Days: DayRef[] = [
+  { id: "tech-change-used-to-write-letters", kind: "lesson", title: { en: "We Used to Write Letters", te: "ఉత్తరాలు రాసేవాళ్ళం" } },
+  { id: "tech-change-everything-has-changed", kind: "lesson", title: { en: "Everything Has Changed", te: "అంతా మారిపోయింది" } },
+  { id: "tech-change-didnt-use-to", kind: "lesson", title: { en: "We Didn't Use to Lock Our Doors", te: "తాళాలు వేసేవాళ్ళం కాదు" } },
+  { id: "tech-change-better-or-worse", kind: "lesson", title: { en: "Better or Worse?", te: "మంచికా, చెడుకా?" } },
+  { id: "tech-change-ive-learned-to", kind: "lesson", title: { en: "I've Learned to Book Tickets Online", te: "ఆన్‌లైన్‌లో టికెట్లు బుక్ చేయడం నేర్చుకున్నాను" } },
+  { id: "w115-conversation", kind: "conversation", title: { en: "Then and Now at the Bank", te: "అప్పటి బ్యాంక్, ఇప్పటి బ్యాంక్" } },
+  { id: "w115-review", kind: "review", title: { en: "Old Ways, New Ways", te: "పాత పద్ధతులు, కొత్త పద్ధతులు" } },
+];
+const week116Days: DayRef[] = [
+  { id: "sharing-experience-if-i-were-you", kind: "lesson", title: { en: "If I Were You", te: "నేనైతే" } },
+  { id: "sharing-experience-what-worked", kind: "lesson", title: { en: "What Worked for Me", te: "నాకు పనికొచ్చింది" } },
+  { id: "sharing-experience-at-your-age", kind: "lesson", title: { en: "When I Was Your Age", te: "మీ వయసులో ఉన్నప్పుడు" } },
+  { id: "sharing-experience-advice-not-orders", kind: "lesson", title: { en: "Advice, Not Orders", te: "సలహా, ఆజ్ఞ కాదు" } },
+  { id: "sharing-experience-three-things", kind: "lesson", title: { en: "Three Things I've Learned", te: "నేను నేర్చుకున్న మూడు విషయాలు" } },
+  { id: "w116-conversation", kind: "conversation", title: { en: "Advice Over Tea", te: "టీ తాగుతూ సలహాలు" } },
+  { id: "w116-review", kind: "review", title: { en: "Advice from the Heart", te: "మనసులోంచి సలహా" } },
+];
+const week117Days: DayRef[] = [
+  { id: "folk-tales-long-ago-a-king", kind: "lesson", title: { en: "Long Ago, There Was a King", te: "అనగనగా ఒక రాజు" } },
+  { id: "folk-tales-tenali-ramakrishna", kind: "lesson", title: { en: "The King Asked Tenali Ramakrishna", te: "రాజు తెనాలి రామకృష్ణను అడిగారు" } },
+  { id: "folk-tales-from-that-day-on", kind: "lesson", title: { en: "From That Day On", te: "ఆ రోజు నుండి" } },
+  { id: "folk-tales-what-proverb-means", kind: "lesson", title: { en: "What Does This Proverb Mean?", te: "ఈ సామెత అర్థం ఏంటి?" } },
+  { id: "folk-tales-your-way", kind: "lesson", title: { en: "Telling a Tale Your Way", te: "మీ పద్ధతిలో కథ" } },
+  { id: "w117-conversation", kind: "conversation", title: { en: "A Storytelling Evening", te: "కథల సాయంత్రం" } },
+  { id: "w117-review", kind: "review", title: { en: "Tales and Sayings", te: "కథలు, సామెతలు" } },
+];
+const week118Days: DayRef[] = [
+  { id: "teaching-others-first-soak", kind: "lesson", title: { en: "First, Soak the Green Gram", te: "ముందు పెసలు నానబెట్టండి" } },
+  { id: "teaching-others-make-sense", kind: "lesson", title: { en: "Does That Make Sense?", te: "అర్థమైందా?" } },
+  { id: "teaching-others-make-sure-you", kind: "lesson", title: { en: "Make Sure You …", te: "… జాగ్రత్తగా చూసుకోండి" } },
+  { id: "teaching-others-not-quite", kind: "lesson", title: { en: "Not Quite, Try Again", te: "ఇంకొంచెం, మళ్ళీ ప్రయత్నించండి" } },
+  { id: "teaching-others-a-ritual", kind: "lesson", title: { en: "Explaining a Ritual Step by Step", te: "పూజ ఎలా చేస్తారో చెప్పడం" } },
+  { id: "w118-conversation", kind: "conversation", title: { en: "Cooking Class at the Club", te: "క్లబ్‌లో వంట క్లాస్" } },
+  { id: "w118-review", kind: "review", title: { en: "Teach It Step by Step", te: "ఒక్కో step గా నేర్పించండి" } },
+];
+const week119Days: DayRef[] = [
+  { id: "life-stories-never-forget", kind: "lesson", title: { en: "A Day I'll Never Forget", te: "మర్చిపోలేని రోజు" } },
+  { id: "life-stories-as-soon-as", kind: "lesson", title: { en: "As Soon As, By Then", te: "వెంటనే, అప్పటికే" } },
+  { id: "life-stories-so-nervous", kind: "lesson", title: { en: "I Was So Nervous", te: "చాలా టెన్షన్‌గా అనిపించింది" } },
+  { id: "life-stories-short-version", kind: "lesson", title: { en: "The Short Version", te: "క్లుప్తంగా చెప్పాలంటే" } },
+  { id: "life-stories-two-minute-talk", kind: "lesson", title: { en: "My Story in Two Minutes", te: "రెండు నిమిషాల్లో నా కథ" } },
+  { id: "w119-conversation", kind: "conversation", title: { en: "Old Friends, New Stories", te: "పాత స్నేహితులు, కొత్త కథలు" } },
+  { id: "w119-review", kind: "review", title: { en: "Telling My Story", te: "నా కథ చెప్పడం" } },
+];
+const week120Days: DayRef[] = [
+  { id: "stage4-review-looking-back", kind: "lesson", title: { en: "Looking Back", te: "వెనక్కి తిరిగి చూస్తే" } },
+  { id: "stage4-review-photo-clearly-told", kind: "lesson", title: { en: "A Photo, Clearly Told", te: "ఫోటో, స్పష్టంగా" } },
+  { id: "stage4-review-advice-from-life", kind: "lesson", title: { en: "Advice from My Life", te: "నా అనుభవంతో సలహా" } },
+  { id: "fix-it-clinic-8", kind: "lesson", title: { en: "Fix-It Clinic", te: "తప్పులు సరిచేసుకుందాం" } },
+  { id: "stage4-review-tale-or-my-story", kind: "lesson", title: { en: "A Tale or My Own Story", te: "కథ గానీ, నా కథ గానీ" } },
+  { id: "w120-conversation", kind: "conversation", title: { en: "The English Club's Annual Day", te: "ఇంగ్లీష్ క్లబ్ వార్షికోత్సవం" } },
+  { id: "w120-review", kind: "review", title: { en: "Stage 4 Review", te: "సులభంగా ఇంగ్లీష్ పునశ్చరణ" } },
+];
+const stage4Weeks: Week[] = [
+  { ...week(81, ["Catching Up with an Old Friend", "పాత స్నేహితులతో కబుర్లు"]), released: true, days: week81Days },
+  { ...week(82, ["The Train Had Left", "రైలు వెళ్లిపోయింది"]), released: true, days: week82Days },
+  { ...week(83, ["Telling Longer Stories", "పెద్ద కథలు చెప్పడం"]), released: true, days: week83Days },
+  { ...week(84, ["If I Had Known …", "ముందే తెలిసుంటే …"]), released: true, days: week84Days },
+  { ...week(85, ["Just in Case", "ముందు జాగ్రత్తగా"]), released: true, days: week85Days },
+  { ...week(86, ["What Did They Ask?", "వాళ్ళు ఏం అడిగారు?"]), released: true, days: week86Days },
+  { ...week(87, ["Has It Been Sent?", "పంపించారా?"]), released: true, days: week87Days },
+  { ...week(88, ["I Got It Repaired", "రిపేర్ చేయించాను"]), released: true, days: week88Days },
+  { ...week(89, ["Everyday Idioms", "రోజువారీ idioms"]), released: true, days: week89Days },
+  { ...week(90, ["Make or Do?", "Make ఆ, Do ఆ?"]), released: true, days: week90Days },
+  { ...week(91, ["Phrasal Verbs with People", "మనుషులతో phrasal verbs"]), released: true, days: week91Days },
+  { ...week(92, ["Health Insurance & Schemes", "హెల్త్ ఇన్సూరెన్స్, పథకాలు"]), released: true, days: week92Days },
+  { ...week(93, ["Making Decisions Together", "కలిసి నిర్ణయం తీసుకోవడం"]), released: true, days: week93Days },
+  { ...week(94, ["Checkpoint: Longer Talk", "చెక్‌పాయింట్: పెద్ద సంభాషణలు"]), released: true, days: week94Days },
+  { ...week(95, ["News & Society", "వార్తలు, సమాజం"]), released: true, days: week95Days },
+  { ...week(96, ["Village or City?", "పల్లెటూరా, సిటీనా?"]), released: true, days: week96Days },
+  { ...week(97, ["Explaining Traditions", "మన సంప్రదాయాలు"]), released: true, days: week97Days },
+  { ...week(98, ["Indian Food & Culture", "మన భోజనం, సంస్కృతి"]), released: true, days: week98Days },
+  { ...week(99, ["Travel Experiences", "ప్రయాణ అనుభవాలు"]), released: true, days: week99Days },
+  { ...week(100, ["Week 100: My English Journey", "100వ వారం: నా ఇంగ్లీష్ ప్రయాణం"]), released: true, days: week100Days },
+  { ...week(101, ["Announcements & Longer Talks", "అనౌన్స్‌మెంట్లు, పెద్ద ప్రసంగాలు"]), released: true, days: week101Days },
+  { ...week(102, ["Speaking for One Minute", "ఒక నిమిషం మాట్లాడటం"]), released: true, days: week102Days },
+  { ...week(103, ["Formal or Informal?", "ఫార్మల్‌గానా, మామూలుగానా?"]), released: true, days: week103Days },
+  { ...week(104, ["Saying No Nicely", "మర్యాదగా వద్దనడం"]), released: true, days: week104Days },
+  { ...week(105, ["Bargaining & Negotiating", "బేరం, మాట్లాడి ఒప్పించడం"]), released: true, days: week105Days },
+  { ...week(106, ["Solving Problems Together", "కలిసి సమస్య తీర్చడం"]), released: true, days: week106Days },
+  { ...week(107, ["Checkpoint: Speaking Up", "చెక్‌పాయింట్: ధైర్యంగా చెప్పడం"]), released: true, days: week107Days },
+  { ...week(108, ["Should Have, Could Have", "అలా చేసుంటే …"]), released: true, days: week108Days },
+  { ...week(109, ["I'll Be Waiting", "నేను ఎదురుచూస్తుంటాను"]), released: true, days: week109Days },
+  { ...week(110, ["Hope or Wish?", "Hope ఆ, Wish ఆ?"]), released: true, days: week110Days },
+  { ...week(111, ["Both, Either, Neither", "రెండూ, ఏదో ఒకటి, ఏదీ కాదు"]), released: true, days: week111Days },
+  { ...week(112, ["Describing Photos", "ఫోటోలు చూసి చెప్పడం"]), released: true, days: week112Days },
+  { ...week(113, ["Clear Speech", "స్పష్టంగా మాట్లాడటం"]), released: true, days: week113Days },
+  { ...week(114, ["Tone of Voice", "మాట తీరు"]), released: true, days: week114Days },
+  { ...week(115, ["Technology & Change", "టెక్నాలజీ, మార్పులు"]), released: true, days: week115Days },
+  { ...week(116, ["Sharing Experience", "అనుభవం పంచుకోవడం"]), released: true, days: week116Days },
+  { ...week(117, ["Folk Tales & Proverbs", "జానపద కథలు, సామెతలు"]), released: true, days: week117Days },
+  { ...week(118, ["Teaching Others", "ఇతరులకు నేర్పించడం"]), released: true, days: week118Days },
+  { ...week(119, ["Stories from My Life", "నా జీవితంలో సంఘటనలు"]), released: true, days: week119Days },
+  { ...week(120, ["Checkpoint: Stage 4 Review", "చెక్‌పాయింట్: సులభంగా ఇంగ్లీష్ పునశ్చరణ"]), released: true, days: week120Days },
+];
 
 const stage5Weeks = weeks(121, [
   ["Natural Replies", "సహజమైన జవాబులు"],
@@ -1200,6 +1560,48 @@ export const checkpoints: Checkpoint[] = [
     ],
     certificate:
       "I can talk about healthy habits, imagine and regret, guess the reason for something, complain to officials about local problems, follow other accents and persuade gently in English.",
+  },
+  {
+    n: 7,
+    week: 94,
+    title: { en: "Longer Talk", te: "పెద్ద సంభాషణలు" },
+    items: [
+      { en: "catch up with an old friend", te: "పాత స్నేహితులతో కబుర్లు చెప్పుకోవడం" },
+      { en: "tell a long story in the right order", te: "పెద్ద కథని వరుసగా చెప్పడం" },
+      { en: "prepare for problems", te: "ఇబ్బందులు రాకముందే సిద్ధంగా ఉండటం" },
+      { en: "get things repaired", te: "వస్తువులు రిపేర్ చేయించుకోవడం" },
+      { en: "use common idioms and phrasal verbs", te: "మామూలుగా వాడే idioms, phrasal verbs వాడటం" },
+    ],
+    certificate:
+      "I can catch up with an old friend, tell a long story in the right order, prepare for problems, get things repaired and use common idioms and phrasal verbs in English.",
+  },
+  {
+    n: 8,
+    week: 107,
+    title: { en: "Speaking Up", te: "ధైర్యంగా చెప్పడం" },
+    items: [
+      { en: "discuss news and traditions", te: "వార్తలు, సంప్రదాయాల గురించి చర్చించడం" },
+      { en: "follow a long announcement or talk", te: "పెద్ద అనౌన్స్‌మెంట్ లేదా ప్రసంగం అర్థం చేసుకోవడం" },
+      { en: "speak for a minute at a meeting", te: "మీటింగ్‌లో ఒక నిమిషం మాట్లాడటం" },
+      { en: "choose formal or informal English", te: "సందర్భాన్ని బట్టి ఫార్మల్‌గానో, మామూలుగానో ఇంగ్లీష్ మాట్లాడటం" },
+      { en: "say no nicely and bargain", te: "మర్యాదగా వద్దనడం, బేరం ఆడటం" },
+    ],
+    certificate:
+      "I can discuss news and traditions, follow a long announcement or talk, speak for a minute at a meeting, choose formal or informal English, say no nicely and bargain in English.",
+  },
+  {
+    n: 9,
+    week: 120,
+    title: { en: "Stage 4 Review", te: "సులభంగా ఇంగ్లీష్ పునశ్చరణ" },
+    items: [
+      { en: "look back on mistakes", te: "జరిగిన పొరపాట్లని వెనక్కి తిరిగి చూసుకోవడం" },
+      { en: "describe a photo", te: "ఫోటోలో ఏముందో వివరించి చెప్పడం" },
+      { en: "speak clearly with a polite tone", te: "స్పష్టంగా, మర్యాదగా మాట్లాడటం" },
+      { en: "share advice from my life", te: "నా అనుభవంతో సలహా ఇవ్వడం" },
+      { en: "tell a story for two minutes", te: "రెండు నిమిషాలు ఒక కథ చెప్పడం" },
+    ],
+    certificate:
+      "I can look back on mistakes, describe a photo, speak clearly with a polite tone, share advice from my life and tell a story for two minutes in English.",
   },
 ];
 

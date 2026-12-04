@@ -54,8 +54,8 @@ test("Journey: Stage 1 open with all twelve weeks, Stage 2 folded with its weeks
   await stage2.locator("summary").click();
   await expect(page.getByRole("button", { name: /Getting Around Town.*Week 14/ })).toBeVisible();
   await expect(page.locator("details", { hasText: "Stage 3" })).toHaveJSProperty("open", false); // released weeks, folded
-  await expect(page.getByRole("region", { name: /Stage 4/ })).toBeVisible(); // nothing released yet: a card
-  await expect(page.getByRole("region", { name: /Stage 5/ })).toBeVisible();
+  await expect(page.locator("details", { hasText: "Stage 4" })).toHaveJSProperty("open", false);
+  await expect(page.getByRole("region", { name: /Stage 5/ })).toBeVisible(); // nothing released yet: a card
   await page.screenshot({ path: `${SHOTS}/journey.png`, fullPage: true });
 });
 

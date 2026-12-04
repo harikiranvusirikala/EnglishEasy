@@ -9,8 +9,11 @@ import { isWritten, loadDay, writtenDayIds } from "./load";
 import { playableDaySchema } from "./schema";
 import type { Lesson } from "./types";
 
+// These walk the whole course (840 days from Stage 4), which can pass 5 seconds when the suite runs in parallel.
+const WHOLE_COURSE = { timeout: 30_000 };
+
 describe("every written day", () => {
-  it("passes every content rule", async () => {
+  it("passes every content rule", WHOLE_COURSE, async () => {
     const built = await buildAll();
     expect(built.length).toBeGreaterThan(0);
     for (const { day, playable, stage, lane } of built) {
@@ -19,7 +22,7 @@ describe("every written day", () => {
     expect(checkCourse(built.map((b) => ({ day: b.day, weekKey: `${b.lane}:${b.week}` })))).toEqual([]);
   });
 
-  it("is in the course map with the same kind and title", async () => {
+  it("is in the course map with the same kind and title", WHOLE_COURSE, async () => {
     const refs = course.stages.flatMap((s) => s.weeks).flatMap((w) => w.days);
     for (const id of writtenDayIds()) {
       const ref = refs.find((r) => r.id === id);
@@ -31,7 +34,7 @@ describe("every written day", () => {
     }
   });
 
-  it("expands to a day the player's schema accepts, and expansion is repeatable", async () => {
+  it("expands to a day the player's schema accepts, and expansion is repeatable", WHOLE_COURSE, async () => {
     for (const { playable, day } of await buildAll()) {
       expect(playableDaySchema.safeParse(playable).success).toBe(true);
       expect(JSON.parse(JSON.stringify(playable))).toEqual(playable);

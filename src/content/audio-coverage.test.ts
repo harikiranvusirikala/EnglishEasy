@@ -11,7 +11,7 @@ import { buildAll } from "./build";
 const AUDIO = join(process.cwd(), "public", "audio");
 
 describe("recorded voice", () => {
-  it("has a clip for every text a released day reads aloud (run `npm run audio` if this fails)", async () => {
+  it("has a clip for every text a released day reads aloud (run `npm run audio` if this fails)", { timeout: 30_000 }, async () => {
     const manifest = parseManifest(JSON.parse(readFileSync(join(AUDIO, "manifest.json"), "utf8")));
     const missing = new Set<string>();
     for (const { playable } of await buildAll()) {

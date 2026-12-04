@@ -63,7 +63,9 @@ describe("/admin", () => {
     expect(screen.getByRole("rowheader", { name: "Week 67 · Checkpoint: Getting Things Done" })).toBeTruthy();
     expect(screen.getByRole("rowheader", { name: "Week 76 · Chatting at the Park" })).toBeTruthy();
     expect(screen.getByRole("rowheader", { name: "Week 80 · Checkpoint: Stage 3 Review" })).toBeTruthy();
-    expect(screen.queryByRole("rowheader", { name: /^Week 81/ })).toBeNull(); // not released
+    expect(screen.getByRole("rowheader", { name: "Week 89 · Everyday Idioms" })).toBeTruthy();
+    expect(screen.getByRole("rowheader", { name: "Week 120 · Checkpoint: Stage 4 Review" })).toBeTruthy();
+    expect(screen.queryByRole("rowheader", { name: /^Week 121/ })).toBeNull(); // not released
   });
 });
 

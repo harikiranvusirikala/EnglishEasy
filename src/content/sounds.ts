@@ -2114,6 +2114,64 @@ export const sounds: Record<number, SoundWeek> = {
       [w("stall", "స్టాల్, బడ్డీ కొట్టు"), w("tall", "పొడుగైన")],
     ],
   },
+  113: {
+    card: {
+      title: "PHO-to-graph and pho-TO-gra-phy",
+      tip: {
+        en: "When a word grows longer, its strong part can move. Say the strong part loud and long; say the rest quickly.",
+        te: "పదం పొడుగయ్యేకొద్దీ దాని గట్టి భాగం జరగొచ్చు. గట్టి భాగాన్ని గట్టిగా, పొడుగ్గా అనండి; మిగతావి త్వరగా.",
+      },
+      sides: [
+        {
+          label: "PHO-to-graph",
+          how: { en: "The shorter word: the strong part comes early.", te: "చిన్న పదం: గట్టి భాగం ముందే వస్తుంది." },
+          words: ["photograph", "electric", "music"],
+        },
+        {
+          label: "pho-TO-gra-phy",
+          how: { en: "The longer word: the strong part moves one step to the right.", te: "పొడవైన పదం: గట్టి భాగం ఒక అడుగు ముందుకి జరుగుతుంది." },
+          words: ["photography", "electricity", "musician"],
+        },
+      ],
+      pair: ["photograph", "photography"],
+    },
+    pairs: [
+      [w("photograph", "ఫోటో"), w("photography", "ఫోటోలు తీసే కళ")],
+      [w("electric", "కరెంటుతో నడిచే"), w("electricity", "కరెంటు, విద్యుత్")],
+      [w("music", "సంగీతం"), w("musician", "సంగీత కళాకారులు")],
+      [w("economy", "ఆర్థిక వ్యవస్థ"), w("economic", "ఆర్థికపరమైన")],
+      [w("accident", "ప్రమాదం"), w("accidental", "అనుకోకుండా జరిగిన")],
+    ],
+  },
+  114: {
+    card: {
+      title: "yes or no up, where or which down",
+      tip: {
+        en: "A flat question can sound cold or bored. Yes or no questions go up at the end; where, when and which questions go down.",
+        te: "ఒకే స్వరంలో అడిగితే ప్రశ్న చల్లగా, విసుగ్గా వినిపిస్తుంది. అవునా కాదా ప్రశ్న చివర పైకి; ఎక్కడ, ఎప్పుడు, ఏ ప్రశ్నలు చివర కిందికి.",
+      },
+      sides: [
+        {
+          label: "yes or no: up",
+          how: { en: "You want a yes or a no: the voice goes up at the end.", te: "అవునా కాదా జవాబు కావాలి: చివర గొంతు పైకి లేస్తుంది." },
+          words: ["Is this the bus to Guntur?", "Does it stop in Tenali?", "Is this seat free?"],
+        },
+        {
+          label: "where, when, which: down",
+          how: { en: "You want a place, a time or a thing: the voice goes down at the end.", te: "ఒక చోటు, టైమ్, వస్తువు కావాలి: చివర గొంతు కిందికి దిగుతుంది." },
+          words: ["Which bus goes to Guntur?", "Where does it stop?", "Which seat is free?"],
+        },
+      ],
+      pair: ["Is this the bus to Guntur?", "Which bus goes to Guntur?"],
+    },
+    pairs: [
+      [w("Is this the bus to Guntur?", "ఇది గుంటూరు బస్సేనా?"), w("Which bus goes to Guntur?", "గుంటూరుకి ఏ బస్సు వెళ్తుంది?")],
+      [w("Does it stop in Tenali?", "ఇది తెనాలిలో ఆగుతుందా?"), w("Where does it stop?", "ఇది ఎక్కడ ఆగుతుంది?")],
+      [w("Is this seat free?", "ఈ సీటు ఖాళీగా ఉందా?"), w("Which seat is free?", "ఏ సీటు ఖాళీగా ఉంది?")],
+      [w("Is the doctor in today?", "డాక్టర్ గారు ఈ రోజు ఉన్నారా?"), w("When is the doctor in?", "డాక్టర్ గారు ఎప్పుడు ఉంటారు?")],
+      [w("Can I pay by UPI?", "UPI తో కట్టొచ్చా?"), w("How can I pay?", "ఎలా కట్టొచ్చు?")],
+    ],
+  },
 };
 
 export const soundOfWeek = (week: number): SoundWeek | undefined => sounds[week];
